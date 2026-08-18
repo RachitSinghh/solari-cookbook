@@ -1,8 +1,8 @@
 node_modules/
 package-lock.json
-.env
 __pycache__/
 *.pyc
 .venv/
 venv/
 screenshot.png
+config.bat
